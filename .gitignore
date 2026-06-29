@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 编辑器/IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# 日志和临时文件
+*.log
+/tmp/
+
+# 本地服务器脚本(测试用,非项目组成部分)
+shot*.js
